@@ -1,0 +1,14 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "tunombre.startpos-porcentaje",
+    "name": "StartPos Porcentaje",
+    "version": "v1.1.0",
+    "developer": "TuNombre",
+    "description": "Pone el porcentaje como nombre de cada StartPos."
+}
